@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRADE Africa - Executive Brief</title>
+    <!-- Tailwind CSS for high performance layouts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Forces the screen to lock perfectly to 100% of the screen height, exactly like image_fa9a0a.jpg */
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            overflow: hidden;
+            font-family: 'Arial', sans-serif;
+            background-color: #0b1528;
+        }
+        /* Custom Brand Color Variables from BRADE MAIN LOGO.eps.png */
+        :root {
+            --brade-navy: #1D3567;
+            --brade-red: #D2232A;
+            --brade-dark-overlay: rgba(11, 21, 40, 0.85);
+        }
+        .bg-brade-navy { background-color: var(--brade-navy); }
+        .text-brade-red { color: var(--brade-red); }
+        .border-brade-red { border-color: var(--brade-red); }
+        
+        /* Interactive Card Hover Effects */
+        .clickable-panel {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .clickable-panel:hover {
+            transform: translateY(-4px);
+            background: rgba(29, 53, 103, 0.4);
+            border-color: var(--brade-red);
+            box-shadow: 0 10px 25px -5px rgba(210, 35, 42, 0.2);
+        }
+    </style>
+</head>
+<body class="text-white flex flex-col justify-between relative">
+
+    <!-- BACKGROUND INDUSTRIAL IMAGE WITH DARK OVERLAY -->
+    <div class="absolute inset-0 z-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1920&q=80');">
+        <div class="w-full h-full" style="background: linear-gradient(180deg, rgba(11,21,40,0.9) 0%, rgba(19,37,71,0.85) 100%);"></div>
+    </div>
+
+    <!-- TOP HEADER / NAV BAR -->
+    <header class="relative z-10 w-full px-8 py-4 flex justify-between items-center bg-black/20 backdrop-blur-sm border-b border-white/10">
+        <a href="https://bradeafrica.com/" target="_blank" class="flex items-center space-x-2">
+            <!-- Placeholder for BRADE MAIN LOGO.eps.png -->
+            <div class="font-black text-2xl tracking-wider text-white">
+                BR<span class="text-brade-red">/\</span>DE <span class="text-xs block tracking-widest text-gray-400 font-normal">AFRICA</span>
+            </div>
+        </a>
+        <div class="hidden md:flex items-center space-x-6 text-sm tracking-wide text-gray-300">
+            <span>📍 East & West Africa (3 Countries)</span>
+            <span>📞 (234) 807 339 3458</span>
+            <span>✉️ info@bradeafrica.com</span>
+        </div>
+    </header>
+
+    <!-- MAIN HERO / VALUES AREA -->
+    <main class="relative z-10 flex-1 flex flex-col justify-center items-center text-center px-6 max-w-5xl mx-auto">
+        <span class="text-brade-red font-bold tracking-widest text-xs uppercase mb-2">Global Expertise. Local Execution.</span>
+        <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-4 leading-tight">
+            Delivering Strategic Energy & <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400">Oilfield Solutions Across Africa</span>
+        </h1>
+        <p class="text-gray-300 text-base md:text-lg max-w-3xl mx-auto mb-8 leading-relaxed">
+            BRADE supports E&P operators with industry-leading standards, advanced project management, and world-class technical engineering to execute projects safely, on time, and on budget.
+        </p>
+        
+        <!-- CALL TO ACTION ACTION BUTTONS -->
+        <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+            <a href="https://bradeafrica.com/" target="_blank" class="px-8 py-3 bg-brade-navy border border-transparent hover:bg-opacity-90 font-semibold rounded shadow-lg transition tracking-wide text-sm bg-[#1D3567]">
+                EXPLORE ALL SERVICES
+            </a>
+            <a href="https://bradeafrica.com/#contact" target="_blank" class="px-8 py-3 bg-transparent border-2 border-brade-red text-white hover:bg-[#D2232A] font-semibold rounded transition tracking-wide text-sm">
+                GET IN TOUCH WITH OPERATIONS
+            </a>
+        </div>
+    </main>
+
+    <!-- CORE DIVISION PANELS / COMPREHENSIVE OVERVIEW -->
+    <section class="relative z-10 w-full px-6 md:px-12 mb-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-7xl mx-auto">
+            
+            <!-- CARD 1 -->
+            <a href="https://bradeafrica.com/" target="_blank" class="clickable-panel p-5 rounded backdrop-blur-md flex flex-col justify-between">
+                <div>
+                    <h3 class="font-bold text-sm text-brade-red tracking-wider uppercase mb-2">Production Management</h3>
+                    <p class="text-xs text-gray-400 leading-normal">Maximizing asset valuation, improving operating capabilities, and minimizing lifting costs from production fields.</p>
+                </div>
+                <span class="text-[10px] text-gray-500 mt-4 block tracking-widest">LEARN MORE →</span>
+            </a>
+
+            <!-- CARD 2 (OCTG HIGHLIGHT) -->
+            <a href="https://bradeafrica.com/" target="_blank" class="clickable-panel p-5 rounded backdrop-blur-md flex flex-col justify-between border-l-2 border-brade-red">
+                <div>
+                    <div class="bg-[#D2232A] text-[9px] uppercase font-bold px-2 py-0.5 rounded inline-block mb-2 tracking-wide">Supply Milestone</div>
+                    <h3 class="font-bold text-sm text-white tracking-wider uppercase mb-1">Oilfield Procurement</h3>
+                    <p class="text-xs text-gray-300 font-semibold mb-1">Over 2,000,000+ OCTG Pipes Supplied</p>
+                    <p class="text-xs text-gray-400 leading-normal">Premium casing, tubing, and heavy-duty equipment deployed safely via optimized supply chain logistics.</p>
+                </div>
+                <span class="text-[10px] text-brade-red mt-3 block font-bold tracking-widest">VIEW SUPPLY PORTFOLIO →</span>
+            </a>
+
+            <!-- CARD 3 -->
+            <a href="https://bradeafrica.com/" target="_blank" class="clickable-panel p-5 rounded backdrop-blur-md flex flex-col justify-between">
+                <div>
+                    <h3 class="font-bold text-sm text-brade-red tracking-wider uppercase mb-2">Integrated Development</h3>
+                    <p class="text-xs text-gray-400 leading-normal">End-to-end rehabilitation and field delivery services encompassing subsurface modeling from first oil and beyond.</p>
+                </div>
+                <span class="text-[10px] text-gray-500 mt-4 block tracking-widest">LEARN MORE →</span>
+            </a>
+
+            <!-- CARD 4 -->
+            <a href="https://bradeafrica.com/" target="_blank" class="clickable-panel p-5 rounded backdrop-blur-md flex flex-col justify-between">
+                <div>
+                    <h3 class="font-bold text-sm text-brade-red tracking-wider uppercase mb-2">Manpower & EPCI</h3>
+                    <p class="text-xs text-gray-400 leading-normal">Providing expert consulting personnel alongside specialized chemical solutions for manufacturing and offshore installations.</p>
+                </div>
+                <span class="text-[10px] text-gray-500 mt-4 block tracking-widest">LEARN MORE →</span>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- TRUST FOOTER BAR (PARTNERS) -->
+    <footer class="relative z-10 w-full bg-black/40 backdrop-blur-md py-3 border-t border-white/5 text-center px-4">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center text-[11px] tracking-wider text-gray-400 gap-2">
+            <div>
+                <span class="text-gray-500 font-bold uppercase mr-2">Strategic Alliances:</span> 
+                <span class="text-gray-300">Halliburton Energy</span> | 
+                <span class="text-gray-300">Shandong Molong Petroleum</span> | 
+                <span class="text-gray-300">MaxTube Dubai (GRE Lining)</span> | 
+                <span class="text-gray-300">Oando</span>
+            </div>
+            <div class="text-gray-500">
+                &copy; 2026 BRADE Group. All Rights Reserved. 
+                <a href="https://bradeafrica.com/" target="_blank" class="text-brade-red underline ml-1 hover:text-white">Go to Main Site</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
